@@ -1,4 +1,4 @@
-# Vanjix Debloat
+###Debloat
 
 Remove Windows 10 and 11 bloat **safely**: preinstalled junk apps, telemetry, ads, tips, Copilot, Bing in Start, Widgets and more. Every change can be undone.
 
